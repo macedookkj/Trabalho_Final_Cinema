@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Reservas</title>
+
+<style>
+body {
+  background: #0d0221;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+h1 {
+  margin-top: 30px;
+  color: #ff00ea;
+  text-shadow: 0 0 15px #ff00ea;
+}
+form {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  width: 40%;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #00eaff;
+  max-height: 1200px;
+  overflow-y: auto;
+}
+label {
+  font-size: 18px;
+  display: block;
+  margin-top: 10px;
+}
+input, select {
+  width: 90%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+button {
+  padding: 12px 30px;
+  background: #ff00ea;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff00ea;
+}
+button:hover {
+  background: #00eaff;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+a.back-button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      width: 40px;
+      height: 40px;
+      border: none;
+      outline: none;
+      color: #00f7ff;
+      background: #22254e;
+      cursor: pointer;
+      position: relative;
+      z-index: 10;
+      border-radius: 10px;
+      font-size: 24px;
+      font-weight: bold;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+      user-select: none;
+    }
+    a.back-button:hover {
+      transform: scale(1.2);
+      background-color: #22254e;
+      color: #00f7ff;
+    }
+    
+</style>
+
+</head>
+<body>
+<a href="inicio.html" class="back-button" title="Voltar">&#8592;</a>
+<h1>Reservar Ingressos</h1>
+
+<form>
+
+<label>Nome Completo</label>
+<input type="text" required>
+
+<label>Filme</label>
+<select required>
+  <option>Chico Bento e a Goiabera Maraviósa</option>
+  <option>Vítoria</option>
+  <option>A Batalha Da Rua Maria Antônia </option>
+  <option>Predador: Badlands</option>
+   <option>Bailarina</option>
+  <option>Como Treinar Seu Dragão </option>
+  <option>Elio </option>
+  <option>Capitão América: Adimiravel Mundo Novo </option>
+</select>
+
+<label>Horário</label>
+<select required>
+  <option>14:00</option>
+  <option>16:00</option>
+  <option>18:00</option>
+  <option>20:00</option>
+  <option>22:00</option>
+</select>
+
+<label>Ingressos</label>
+<input type="number" min="1" max="10" required>
+
+<label>Telefone</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email">
+
+<label>Data da Sessão</label>
+<input type="date">
+
+<label>Tipo de Assento</label>
+<select>
+  <option>Comum</option>
+  <option>VIP</option>
+  <option>Casal</option>
+</select>
+
+<label>Método de Pagamento</label>
+<select>
+  <option>Pix</option>
+  <option>Cartão</option>
+  <option>Dinheiro</option>
+</select>
+
+<label>CEP</label>
+<input type="text">
+
+<label>Cidade</label>
+<input type="text">
+
+<label>Bairro</label>
+<input type="text">
+
+<label>Endereço</label>
+<input type="text">
+
+<label>Número da Casa</label>
+<input type="text">
+
+<label>Complemento</label>
+<input type="text">
+
+<label>CPF</label>
+<input type="text">
+
+<label>Observações</label>
+<input type="text">
+
+<button type="submit">Enviar Reserva</button>
+
+</form>
+
+</body>
+</html>

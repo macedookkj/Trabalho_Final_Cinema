@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Início</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  background: url('https://wallpapers.com/images/hd/all-black-background-9f98uy9116evm598.jpg') center/cover fixed;
+}
+h1 {
+  margin-top: 40px;
+  color: #ff00ea;
+  text-shadow: 0 0 15px #ff00ea;
+}
+.filmes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 50px auto;
+  max-width: 1000px;
+}
+.card {
+  width: 22%;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  background: rgba(0,0,0,0.55);
+  box-shadow: 0 0 14px #00eaff;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px #ff00ea;
+}
+.card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+.card-title {
+  padding: 12px;
+  color: #00eaff;
+  font-size: 18px;
+  font-weight: bold;
+  text-shadow: 0 0 8px #00eaff;
+}
+</style>
+</head>
+<body>
+<h1>Em Cartaz</h1>
+
+<div class="filmes">
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://i.postimg.cc/rsYybQxS/D-NQ-NP-773620-MLB83252663939-032025-O-(1).webp">
+    <div class="card-title">Chico Bento e a Goiabeira Maraviósa</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://i.postimg.cc/Zqhb19vR/215d9754c406cd0ebe0af0e08e6eb518.webp">
+    <div class="card-title">Vitória</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://i.postimg.cc/90SV1zHx/2.jpg">
+    <div class="card-title">A Batalha da Rua Maria Antônia</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://i.postimg.cc/ZY9qvhmk/1.webp">
+    <div class="card-title">Predator: Badlands</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://ingresso-a.akamaihd.net/prd/img/movie/bailarina/4b4f37ae-b191-499f-8414-685ba8c0226c.webp">
+    <div class="card-title">Bailarina</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://img.elo7.com.br/product/zoom/264F47B/big-poster-filme-como-treinar-seu-dragao-4-lo03-tam-90x60-cm-presente-geek.jpg">
+    <div class="card-title">Como Treinar o Seu Dragão</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://lumiere-a.akamaihd.net/v1/images/image003_312ecbc3.jpeg?region=0,0,734,1047">
+    <div class="card-title">Elio</div>
+  </div>
+  <div class="card" onclick="parent.article.location='reservas.html';">
+    <img src="https://br.web.img2.acsta.net/img/56/0c/560c72bf877f88472877898cebe00ff0.jpg">
+    <div class="card-title">Capitão América: Admirável Mundo Novo</div>
+  </div>
+</div>
+</body>
+</html>
